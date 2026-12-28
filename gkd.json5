@@ -40,6 +40,20 @@
               "matches": "[vid=\"native_ad_close_iv\"][clickable=true]"
             }
           ]
+        },
+        {
+          "key": 2,
+          "name": "原生广告-卡片关闭",
+          "activityIds": "com.zasko.modulemain.mvpdisplay.activity.X35MainActivity",
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[vid=\"native_ad_container\"] > ImageView[clickable=true][vid=null]"
+            }
+          ]
         }
       ]
     },
