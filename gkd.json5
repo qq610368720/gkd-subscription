@@ -51,7 +51,7 @@
           "rules": [
             {
               "key": 0,
-              "matches": "[vid=\"native_ad_container\"] > ImageView[clickable=true][vid=null]"
+              "matches": "@ImageView <2 RelativeLayout <4 RelativeLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
             }
           ]
         }
