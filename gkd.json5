@@ -1,0 +1,57 @@
+{
+  "id": 1798500001,
+  "name": "我的GKD订阅",
+  "version": 1,
+  "author": "xiezhiwei",
+  "updateUrl": "./gkd.json5",
+  "checkUpdateUrl": "./gkd.version.json5",
+  "supportUri": "https://gkd.li/",
+  "categories": [],
+  "globalGroups": [],
+  "apps": [
+    {
+      "id": "com.juanvision.EseeNetProj",
+      "name": "易视云",
+      "groups": [
+        {
+          "key": 0,
+          "name": "信息流广告-启明",
+          "activityIds": "com.zasko.modulemain.mvpdisplay.activity.X35MainActivity",
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 300,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[vid=\"qiming_iv_close\"][clickable=true]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.kmxs.reader",
+      "name": "七猫免费小说",
+      "groups": [
+        {
+          "key": 0,
+          "name": "更新提示",
+          "activityIds": "com.km.app.update.UpdateVersionV2Activity",
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 300,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[id=\"com.kmxs.reader:id/tv_update_cancel\"]"
+            },
+            {
+              "key": 1,
+              "matches": "[id=\"com.kmxs.reader:id/iv_update_close\"]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
