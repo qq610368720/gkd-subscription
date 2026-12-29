@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 1,
+  "version": 2,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -78,6 +78,10 @@
             {
               "key": 1,
               "matches": "[vid=\"qiming_widget_iv_close\"]"
+            },
+            {
+              "key": 2,
+              "matches": "[text*=\"跳过\"]"
             }
           ]
         },
