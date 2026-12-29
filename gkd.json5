@@ -16,7 +16,9 @@
         {
           "key": 0,
           "name": "信息流广告-启明",
-          "activityIds": "com.zasko.modulemain.mvpdisplay.activity.X35MainActivity",
+          "activityIds": [
+            "com.zasko.modulemain."
+          ],
           "actionMaximum": 3,
           "matchTime": 10000,
           "actionDelay": 300,
@@ -30,7 +32,9 @@
         {
           "key": 1,
           "name": "原生广告-关闭",
-          "activityIds": "com.zasko.modulemain.mvpdisplay.activity.X35MainActivity",
+          "activityIds": [
+            "com.zasko.modulemain."
+          ],
           "actionMaximum": 3,
           "matchTime": 10000,
           "actionDelay": 500,
@@ -44,7 +48,9 @@
         {
           "key": 2,
           "name": "原生广告-卡片关闭",
-          "activityIds": "com.zasko.modulemain.mvpdisplay.activity.X35MainActivity",
+          "activityIds": [
+            "com.zasko.modulemain."
+          ],
           "actionMaximum": 3,
           "matchTime": 10000,
           "actionDelay": 500,
@@ -52,6 +58,97 @@
             {
               "key": 0,
               "matches": "@ImageView <2 RelativeLayout <4 RelativeLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
+            }
+          ]
+        },
+        {
+          "key": 3,
+          "name": "开屏广告-启明",
+          "activityIds": [
+            "com.juanvision.modulelogin.activity.SplashActivity"
+          ],
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 300,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[vid=\"qiming_widget_tv_skip\"]"
+            },
+            {
+              "key": 1,
+              "matches": "[vid=\"qiming_widget_iv_close\"]"
+            }
+          ]
+        },
+        {
+          "key": 4,
+          "name": "插屏广告-启明",
+          "activityIds": [
+            "com.juanvision.modulelogin.activity.InterAdActivity"
+          ],
+          "actionMaximum": 3,
+          "matchTime": 8000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[vid=\"qiming_interstitial_iv_skip\"]"
+            },
+            {
+              "key": 1,
+              "matches": "[vid=\"qiming_library_iv_close\"]"
+            },
+            {
+              "key": 2,
+              "matches": "[vid=\"qiming_library_iv_skip\"]"
+            }
+          ]
+        },
+        {
+          "key": 5,
+          "name": "原生广告-图标关闭",
+          "activityIds": [
+            "com.zasko.modulemain."
+          ],
+          "actionMaximum": 3,
+          "matchTime": 8000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[vid=\"native_ad_icon_close\"]"
+            },
+            {
+              "key": 1,
+              "matches": "[vid=\"native_ad_close\"]"
+            }
+          ]
+        },
+        {
+          "key": 6,
+          "name": "三方SDK广告-跳过",
+          "activityIds": [
+            "com.byazt.tj.Stub_",
+            "com.qq.e.ads.",
+            "com.anythink.",
+            "com.baidu.mobads.sdk.api.",
+            "com.beizi.",
+            "com.sigmob.",
+            "com.mbridge.",
+            "cn.haorui."
+          ],
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 300,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "[text^=\"跳过\"]"
+            },
+            {
+              "key": 1,
+              "matches": "[text*=\"关闭广告\"]"
             }
           ]
         }
