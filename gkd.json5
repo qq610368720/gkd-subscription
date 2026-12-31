@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 2,
+  "version": 3,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -25,7 +25,7 @@
           "rules": [
             {
               "key": 0,
-              "matches": "[vid=\"qiming_iv_close\"][clickable=true]"
+              "matches": "[vid=\"qiming_iv_close\"][clickable=true][visibleToUser=true]"
             }
           ]
         },
@@ -41,7 +41,11 @@
           "rules": [
             {
               "key": 0,
-              "matches": "[vid=\"native_ad_close_iv\"][clickable=true]"
+              "matches": "[vid=\"native_ad_close_iv\"][clickable=true][visibleToUser=true]"
+            },
+            {
+              "key": 1,
+              "matches": "[vid=\"ptgImgClose\"][clickable=true][visibleToUser=true]"
             }
           ]
         },
@@ -58,6 +62,10 @@
             {
               "key": 0,
               "matches": "@ImageView <2 RelativeLayout <4 RelativeLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
+            },
+            {
+              "key": 1,
+              "matches": "@ImageView < FrameLayout <4 FrameLayout <2 LinearLayout < FrameLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
             }
           ]
         },
@@ -121,11 +129,11 @@
           "rules": [
             {
               "key": 0,
-              "matches": "[vid=\"native_ad_icon_close\"]"
+              "matches": "[vid=\"native_ad_icon_close\"][visibleToUser=true]"
             },
             {
               "key": 1,
-              "matches": "[vid=\"native_ad_close\"]"
+              "matches": "[vid=\"native_ad_close\"][visibleToUser=true]"
             }
           ]
         },
