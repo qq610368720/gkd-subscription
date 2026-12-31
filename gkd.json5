@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 5,
+  "version": 6,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -201,6 +201,29 @@
             {
               "key": 1,
               "matches": "[id=\"com.kmxs.reader:id/iv_update_close\"]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.cainiao.wireless",
+      "name": "菜鸟",
+      "groups": [
+        {
+          "key": 0,
+          "name": "活动弹窗-关闭",
+          "activityIds": [
+            "com.cainiao.wireless.homepage.view.activity.HomePageActivity"
+          ],
+          "actionMaximum": 1,
+          "matchTime": 8000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "@TextView[clickable=true][width=100][height=92]",
+              "action": "clickNode"
             }
           ]
         }
