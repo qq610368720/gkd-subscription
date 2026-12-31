@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 4,
+  "version": 5,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -53,7 +53,11 @@
             },
             {
               "key": 3,
-              "matches": "@ImageView < FrameLayout <9 FrameLayout <3 FrameLayout < FrameLayout < [id=\"android:id/content\"]"
+              "matches": "@ImageView[visibleToUser=true] < FrameLayout <9 FrameLayout <3 FrameLayout < FrameLayout < [id=\"android:id/content\"]"
+            },
+            {
+              "key": 4,
+              "matches": "@ImageView[visibleToUser=true] < FrameLayout <5 FrameLayout <3 FrameLayout < FrameLayout < [id=\"android:id/content\"]"
             }
           ]
         },
