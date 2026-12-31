@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 3,
+  "version": 4,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -46,6 +46,14 @@
             {
               "key": 1,
               "matches": "[vid=\"ptgImgClose\"][clickable=true][visibleToUser=true]"
+            },
+            {
+              "key": 2,
+              "matches": "[vid=\"exit_button\"][clickable=true][visibleToUser=true]"
+            },
+            {
+              "key": 3,
+              "matches": "@ImageView < FrameLayout <9 FrameLayout <3 FrameLayout < FrameLayout < [id=\"android:id/content\"]"
             }
           ]
         },
@@ -66,6 +74,10 @@
             {
               "key": 1,
               "matches": "@ImageView < FrameLayout <4 FrameLayout <2 LinearLayout < FrameLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
+            },
+            {
+              "key": 2,
+              "matches": "@ImageView < FrameLayout <4 FrameLayout <3 LinearLayout < FrameLayout < FrameLayout < FrameLayout < FrameLayout < [vid=\"native_ad_container\"]"
             }
           ]
         },
