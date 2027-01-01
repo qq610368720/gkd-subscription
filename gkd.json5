@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 7,
+  "version": 8,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -252,6 +252,31 @@
               "key": 0,
               "matches": "@Image < View <2 View < View <7 View <2 View < View < View < View < WebView < WebView < [vid=\"webContainer\"]",
               "action": "clickCenter"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.ss.android.ugc.aweme",
+      "name": "抖音",
+      "groups": [
+        {
+          "key": 0,
+          "name": "小游戏插屏广告-关闭",
+          "actionMaximum": 2,
+          "matchTime": 10000,
+          "actionDelay": 300,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "@ImageView <3 FrameLayout < FrameLayout < FrameLayout < FrameLayout < FrameLayout < [vid=\"au\"]",
+              "action": "clickNode"
+            },
+            {
+              "key": 1,
+              "matches": "@ImageView[clickable=true][visibleToUser=true][width=98][height=98]",
+              "action": "clickNode"
             }
           ]
         }
