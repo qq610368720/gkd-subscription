@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 8,
+  "version": 9,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -276,6 +276,16 @@
             {
               "key": 1,
               "matches": "@ImageView[clickable=true][visibleToUser=true][width=98][height=98]",
+              "action": "clickNode"
+            },
+            {
+              "key": 2,
+              "matches": "@ImageView < ViewGroup <2 FrameLayout < FrameLayout < RelativeLayout < [vid=\"au\"]",
+              "action": "clickCenter"
+            },
+            {
+              "key": 3,
+              "matches": "[vid=\"r36\"]",
               "action": "clickNode"
             }
           ]
