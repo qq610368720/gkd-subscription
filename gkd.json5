@@ -1,7 +1,7 @@
 {
   "id": 1798500001,
   "name": "我的GKD订阅",
-  "version": 9,
+  "version": 10,
   "author": "q610368720",
   "updateUrl": "./gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
@@ -286,6 +286,46 @@
             {
               "key": 3,
               "matches": "[vid=\"r36\"]",
+              "action": "clickNode"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "com.vivo.hybrid",
+      "name": "快应用框架服务",
+      "groups": [
+        {
+          "key": 0,
+          "name": "横幅广告-关闭",
+          "activityIds": [
+            "com.vivo.hybrid.qgame.GameLauncherActivity"
+          ],
+          "actionMaximum": 3,
+          "matchTime": 10000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "@ImageView <4 RelativeLayout < RelativeLayout < RelativeLayout < FrameLayout < FrameLayout <3 FrameLayout < [vid=\"game_view_content\"]",
+              "action": "clickNode"
+            }
+          ]
+        },
+        {
+          "key": 1,
+          "name": "激励广告-关闭",
+          "activityIds": [
+            "com.vivo.hybrid.game.feature.ad.rewardad.RewardActivityAdapter"
+          ],
+          "actionMaximum": 1,
+          "matchTime": 10000,
+          "actionDelay": 500,
+          "rules": [
+            {
+              "key": 0,
+              "matches": "@TextView <3 LinearLayout <3 RelativeLayout < RelativeLayout < [id=\"android:id/content\"]",
               "action": "clickNode"
             }
           ]
